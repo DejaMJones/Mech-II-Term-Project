@@ -1,26 +1,11 @@
 # The 8 buttons in the "Contacting ___" box (2 columns, left-to-right).
 # Point them anywhere you want - they're just links.
-- label: "Add to Friends"
+- label: "Follow on GitHub"
   icon: "➕"
-  url: "#"   # opens the Subscribe popup
-- label: "Forward to Friend"
-  icon: "📨"
-  url: "mailto:djones74@calpoly.edu"
+  url: "https://github.com/DejaMJones"   # opens the follow popup
 - label: "Send Message"
   icon: "✉️"
-  url: "mailto:djones74@calpoly.edu"
-- label: "Add to Favorites"
-  icon: "⭐"
-  url: "#"
-- label: "IM / Call"
-  icon: "💬"
-  url: "#"                      # e.g. your Discord invite link
+  url: "mailto:djones74@calpoly.edu"                 
 - label: "Block User"
   icon: "🚫"
-  url: "#"                      # it's a joke button. you can't block me.
-- label: "Add to Group"
-  icon: "👥"
-  url: "#"                      # e.g. your Discord server
-- label: "Rank User"
-  icon: "🏆"
-  url: "#comments"
+  url: "https://www.youtube.com/watch?v=y8oIfhsdDPM"                   # it's a joke button. you can't block me :p
