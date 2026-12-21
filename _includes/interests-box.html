@@ -1,0 +1,12 @@
+{% assign p = site.data.profile %}
+<section class="box">
+  <h2 class="box-header">{{ p.name }}'s Interests</h2>
+  <table class="info-table">
+    {% for item in p.interests %}
+      <tr>
+        <th>{{ item.label }}</th>
+        <td>{% if item.url %}<a href="{% include url.html u=item.url %}">{{ item.value }}</a>{% else %}{{ item.value }}{% endif %}</td>
+      </tr>
+    {% endfor %}
+  </table>
+</section>

@@ -1,0 +1,22 @@
+# ==========================================================
+#  _config.yml  -  site-wide settings for Jekyll
+#  NOTE: Jekyll only reads this file when the server starts.
+#  If you change it while running "jekyll serve", restart it.
+# ==========================================================
+
+title: "jermzspace"          # shows in the browser tab AND as the logo text
+description: "TheJermz - horror & competitive gaming on PS5 and PC"
+
+# ---- THE #1 GOTCHA ON GITHUB PAGES ----
+# Repo named  <your-username>.github.io  -> leave baseurl as ""
+# Any other repo name, e.g. "myspace-site" -> baseurl: "/myspace-site"
+baseurl: ""
+url: ""                      # e.g. "https://your-username.github.io"
+
+markdown: kramdown
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
