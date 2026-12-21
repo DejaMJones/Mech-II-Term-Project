@@ -60,6 +60,12 @@ details:
     value: "???"
   - label: "Education"
     value: "Soon-to-be Mechanical Engineering Grad"
+  
+# ---- Image at the top of the right column ----
+top_image:
+  file: "/assets/images/track_image.png.jpg"
+  alt: "Term PRohect Game Board"   # describes the image for screen readers
+  caption: ""                      # optional text under the image; leave "" for none
 
 # ---- Video box ----
 video:
@@ -96,7 +102,7 @@ about_me: |
   - **Coordinator state machine (LineTask):** uses these cues to decide each transition to the next maneuver
   
 # ---- Friends box ----
-friend_count: 100          # the big number in "Suki has __ friends." (delete to auto-count)
+friend_count: 30          # the big number in "Suki has __ friends." (delete to auto-count)
 friends_links:
   all: "#friends"
   online: "#friends"
@@ -156,9 +162,4 @@ box1_body: |
   - **Encoder distance triggers:** the most repeatable way to know when to leave the line or stop pushing the cup
   - **Lap counting:** add up the heading change and stop the loop at 360°
   - **Timeouts:** a nonblocking time check keeps Romi from driving forever if a cue is missed
-  
-# ---- Image at the top of the right column ----
-top_image:
-  file: "/assets/images/banner.jpg"
-  alt: "Suki on the game board"   # describes the image for screen readers
-  caption: ""                      # optional text under the image; leave "" for none
+
