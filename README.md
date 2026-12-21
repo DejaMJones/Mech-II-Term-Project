@@ -1,4 +1,4 @@
-# jermzspace: a 2009-MySpace-style Jekyll site
+# Fillster Template: a 2009-MySpace-style Jekyll site
 
 ## Folder map
 
