@@ -3,7 +3,7 @@
   <h2 class="box-header">{{ p.name }}'s Details</h2>
   <div class="url-row">
     <span class="url-badge">URL</span>
-    <a href="{{ p.url }}">{{ p.url_label }}</a>
+    <a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.url_label }}</a>
   </div>
   <table class="info-table">
     {% for item in p.details %}
