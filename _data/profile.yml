@@ -69,10 +69,9 @@ video:
 
 # ---- Blurbs box  ( the  |  lets you write multiple lines / paragraphs ) ----
 about_me: |
-  Welcome to my Myspace! I'm Suki, and I help Deja Jones, Tiffany Mosqueda, and 
+  Welcome to my Myspace! I'm Suki the Romi and I help Deja Jones, Tiffany Mosqueda, and 
   Karen Miranda from Mech 25 learn Mechatronics using Python and MicroPython.
-
-  When I'm not running around the track I like chillin' in my box with the spare parts.
+  
 
 who_to_meet: |
   Anyone brave enough to test their code out on me.
