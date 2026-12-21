@@ -20,7 +20,7 @@ mood: "rushed"
 mood_emoji: "🚀"
 
 view_my:
-  - label: "Diagrmas"
+  - label: "Diagrams"
     url: "#"
   - label: "Videos"
     url: "https://www.youtube.com/@dejajones4468/videos"      # CHECK: is @TheJermz your real handle?
