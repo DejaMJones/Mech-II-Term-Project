@@ -200,3 +200,8 @@ a:hover { text-decoration: underline; }
   .friend-grid { grid-template-columns: repeat(2, 1fr); }
   .comment { grid-template-columns: 1fr; }
 }
+
+/* Shrink all the content, but not the background */
+.topbar, .navbar, .page, .site-footer {
+  zoom: 0.8;
+}
