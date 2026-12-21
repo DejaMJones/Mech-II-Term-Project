@@ -13,7 +13,7 @@ photo: "/assets/images/profile.svg"   # swap for /assets/images/profile.jpg once
 about_lines:
   - "Pink Romi Bot"
   - "23 years old"
-  - "Can Luis Obispo, CA"
+  - "San Luis Obispo, CA"
   - "United States"
 
 mood: "spooked"
@@ -23,21 +23,20 @@ view_my:
   - label: "Pics"
     url: "#"
   - label: "Videos"
-    url: "https://www.youtube.com/@TheJermz/videos"      # CHECK: is @TheJermz your real handle?
+    url: "https://www.youtube.com/@dejajones4468/videos"      # CHECK: is @TheJermz your real handle?
   - label: "Playlists"
-    url: "https://www.youtube.com/@TheJermz/playlists"
+    url: "https://www.youtube.com/@dejajones4468.playlists"
 
 # ---- Music player box ----
 song:
-  title: "Track Name"
-  artist: "Artist Name"
-  file: ""            # e.g. "/assets/audio/song.mp3"  (only use music you have the rights to!)
+  title: "Everythang Pinka"
+  artist: "Monaleo"
+  file: "/assets/audio/Everythang Pinka (Clean).mp3"            # e.g. "/assets/audio/song.mp3"  (only use music you have the rights to!)
 
 # ---- Interests box (label column / value column) ----
 interests:
   - label: "General"
     value: "Obstacle courses, everything pink"
-    url: ""
   - label: "Music"
     value: "Whatever's on the stream playlist"
   - label: "Movies"
@@ -66,8 +65,7 @@ details:
 video:
   title: "Latest video"
   # The ID is the part after  watch?v=  in a YouTube link.
-  # This placeholder is... a classic. Replace it with one of YOUR videos.
-  youtube_id: "dQw4w9WgXcQ"
+  youtube_id: "mcBgUyG-dsE"
 
 # ---- Blurbs box  ( the  |  lets you write multiple lines / paragraphs ) ----
 about_me: |
