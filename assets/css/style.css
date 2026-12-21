@@ -4,10 +4,9 @@
 
 /* ---------- 1. THEME COLORS ----------
    Every color on the page comes from these variables.
-   Change one here and it changes everywhere.
-   The "Pick a Color" radio buttons swap to the [data-theme] sets below. */
+   Change one here and it changes everywhere. */
 :root {
-  --page-bg:      #FFA3F5;   /* pink behind the stars */
+  --page-bg:      #FFA3F5;   /* pink behind the background GIF */
   --topbar-bg:    #2A2A2A;
   --nav-bg:       #CD00CD;
   --nav-link:     #FFCCDD;
@@ -27,22 +26,11 @@ body {
   font-family: Verdana, Tahoma, "DejaVu Sans", Arial, sans-serif;
   font-size: 15px;
   color: var(--text);
-  background: var(--page-bg) url("../images/311h.gif") repeat;
-  background-attachment: fixed;            /* stars stay put while you scroll, like the original */
+  background: var(--page-bg) url("../images/311h.gif") repeat;   /* Fillster background #311 */
+  background-attachment: fixed;            /* background stays put while you scroll, like the original */
 }
-/* The "live" sparkle layer: a see-through animated SVG laid over the star
-   background. pointer-events:none means clicks pass straight through it. */
-body::before {
-  content: "";
-  position: fixed; inset: 0;
-  background: url("../images/sparkles.svg") repeat;
-  pointer-events: none;
-  z-index: 0;
-}
-/* Keep all real content ABOVE the sparkle layer */
+/* Keep all content above the background */
 .topbar, .navbar, .page, .site-footer { position: relative; z-index: 1; }
-/* Visitors who turn off animations in their OS settings don't get flicker */
-@media (prefers-reduced-motion: reduce) { body::before { display: none; } }
 
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; }
@@ -74,7 +62,7 @@ a:hover { text-decoration: underline; }
   background: linear-gradient(#FFFFFF, #D6E4F5);
 }
 
-/* ---------- 4. RED NAV BAR ---------- */
+/* ---------- 4. NAV BAR (magenta strip) ---------- */
 .navbar { background: var(--nav-bg); }
 .navbar-inner {
   max-width: 1000px; margin: 0 auto; padding: 0 20px;
@@ -95,7 +83,7 @@ a:hover { text-decoration: underline; }
   align-items: start;
 }
 
-/* ---------- 6. THE BOXES (dark background, red border) ---------- */
+/* ---------- 6. THE BOXES (maroon background, magenta border) ---------- */
 .box {
   background: var(--box-bg);
   border: 3px solid var(--box-border);
@@ -116,7 +104,7 @@ a:hover { text-decoration: underline; }
 .mood-emoji { font-size: 20px; }
 .view-my { font-size: 16px; margin-top: 2px; }
 
-/* Contacting box: dark title strip + light gray button area */
+/* Contacting box: title strip + light gray button area */
 .contact-box { padding: 0; }
 .contact-box .box-header { margin: 0; padding: 12px 18px; }
 .contact-grid {
@@ -157,14 +145,26 @@ a:hover { text-decoration: underline; }
   padding: 1px 5px; border: 1px solid #C0601A; border-radius: 2px; margin-right: 4px;
 }
 
+/* Image box above the video: shows the WHOLE image, no cropping */
+.image-box { padding: 0; }
+.image-box img { width: 100%; height: auto; display: block; }
+.image-caption { margin: 0; padding: 8px 14px; font-size: 14px; }
+
 /* Video box: 16:9 YouTube player */
 .video-box { padding: 0; background: #000000; }
 .video-wrap { position: relative; aspect-ratio: 16 / 9; }
 .video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
-/* Blurbs */
+/* Blurbs + the extra text boxes (subheaders, bullets, code) */
 .blurbs-box h3 { font-size: 18px; margin: 18px 0 8px; }
 .blurbs-box p { line-height: 1.4; margin: 0 0 12px; }
+.blurbs-box pre {
+  background: #1A1A1A;
+  padding: 10px;
+  overflow-x: auto;
+  font-size: 13px;
+  border-radius: 4px;
+}
 
 /* Friend Space */
 .friend-count { font-weight: bold; margin: 0 0 16px 22px; }
@@ -183,8 +183,8 @@ a:hover { text-decoration: underline; }
 .add-comment { text-align: right; }
 
 /* ---------- 7. FOOTER ---------- */
-.site-footer { text-align: center; font-size: 12px; color: #CC0000; padding: 6px 20px 34px; }
-.site-footer a { color: #CC0000; }
+.site-footer { text-align: center; font-size: 12px; color: var(--box-border); padding: 6px 20px 34px; }
+.site-footer a { color: var(--box-border); }
 .copyright { margin-top: 6px; }
 
 /* ---------- 8. PHONES / SMALL SCREENS ---------- */
@@ -201,20 +201,7 @@ a:hover { text-decoration: underline; }
   .comment { grid-template-columns: 1fr; }
 }
 
-/* Shrink all the content, but not the background */
+/* ---------- 9. SHRINK EVERYTHING BUT THE BACKGROUND ---------- */
 .topbar, .navbar, .page, .site-footer {
   zoom: 0.8;
 }
-
-.blurbs-box pre {
-  background: #1A1A1A;
-  padding: 10px;
-  overflow-x: auto;
-  font-size: 13px;
-  border-radius: 4px;
-}
-
-/* Image box above the video */
-.image-box { padding: 0; }
-.image-box img { width: 100%; height: auto; display: block; }
-.image-caption { margin: 0; padding: 8px 14px; font-size: 14px; }
