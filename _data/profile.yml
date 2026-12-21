@@ -31,7 +31,7 @@ view_my:
 song:
   title: "Everythang Pinka"
   artist: "Monaleo"
-  file: "/assets/audio/EverythangPinka(Clean).mp3"            # e.g. "/assets/audio/song.mp3"  (only use music you have the rights to!)
+  file: "/assets/audio/EverythangPinka.mp3"            # e.g. "/assets/audio/song.mp3"  (only use music you have the rights to!)
 
 # ---- Interests box (label column / value column) ----
 interests:
