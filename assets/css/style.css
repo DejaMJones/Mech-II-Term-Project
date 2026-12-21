@@ -213,3 +213,8 @@ a:hover { text-decoration: underline; }
   font-size: 13px;
   border-radius: 4px;
 }
+
+/* Image box above the video */
+.image-box { padding: 0; }
+.image-box img { width: 100%; height: auto; display: block; }
+.image-caption { margin: 0; padding: 8px 14px; font-size: 14px; }
