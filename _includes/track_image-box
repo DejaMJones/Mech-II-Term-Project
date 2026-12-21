@@ -1,0 +1,5 @@
+{% assign img = site.data.profile.top_image %}
+<section class="box image-box">
+  <img src="{% include url.html u=img.file %}" alt="{{ img.alt }}">
+  {% if img.caption %}<p class="image-caption">{{ img.caption }}</p>{% endif %}
+</section>
