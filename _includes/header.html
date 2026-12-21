@@ -16,7 +16,7 @@
 <nav class="navbar">
   <div class="navbar-inner">
     {% for item in site.data.nav %}
-      <a href="{% include url.html u=item.url %}">{{ item.label }}</a>
+      <a href="{% include url.html u=item.url %}"{% if item.url contains '://' %} target="_blank" rel="noopener"{% endif %}>{{ item.label }}</a>
     {% endfor %}
   </div>
 </nav>
