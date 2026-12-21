@@ -112,7 +112,7 @@ friends_links:
 add_comment_url: "mailto:djones74@calpoly.edu"
 
 # ---- Extra left-column boxes ----
-box1_title: Theory and Implementation"
+box1_title: Theory and Implementation
 box1_body: |
   ### Design Principles
   - **Cascaded control:** an outer navigation loop decides how fast each wheel should spin, and an inner loop makes each wheel actually hit that speed
