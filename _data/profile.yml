@@ -7,7 +7,7 @@
 
 name: "Suki the Romi"                         # used in "Contacting Suki", "Suki's Interests"...
 headline: "Suki, Mech 25"                  # big title at the top of the profile box
-photo: "/assets/images/profile.svg"   # swap for /assets/images/profile.jpg once you upload one
+photo: "/assets/images/SukiProgile.jpeg"   # swap for /assets/images/profile.jpg once you upload one
 
 # Lines next to the profile photo (add or remove as many as you want)
 about_lines:
