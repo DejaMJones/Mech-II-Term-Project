@@ -106,15 +106,53 @@ friends_links:
 add_comment_url: "mailto:djones74@calpoly.edu"
 
 # ---- Extra left-column boxes ----
-box1_title: "Box One Title"
+box1_title: Theory and Implementation"
 box1_body: |
-  ### Subheader
-  - First bullet
-  - **Bold label:** second bullet
+  ### Design Principles
+  - **Cascaded control:** an outer navigation loop decides how fast each wheel should spin, and an inner loop makes each wheel actually hit that speed
+  - **Cooperative multitasking:** every task runs a short, nonblocking update so the scheduler never stalls
+  - **Reuse what works:** line following is the default behavior, and distance, heading and bump events trigger the special maneuvers
+  - **One owner per motor:** shared flags stop two tasks from commanding the same motor at once
 
-box2_title: "Box Two Title"
-box2_body: |
-  Regular paragraph text works too.
+  ### Task Structure
+  - **Task Line (20 ms, priority 2):** the mission coordinator; reads the reflectance array, IMU and encoders, and sends wheel-speed requests
+  - **Task Left / Task Right (10 ms, priority 1):** individual motor tests; they step aside while autonomous mode is on
+  - **Task User (50 ms, priority 0):** start command, settings and status reports
+  - **Shared data:** start and enable flags, the two wheel controllers, and a navigation status report
 
-  ### Another Subheader
-  - Bullet
+  ### State Transitions
+  - **Wait → Lane change:** blue button pressed
+  - **Lane change → Line follow:** line found again by the reflectance array
+  - **Line follow → Garage:** encoder distance reached
+  - **Garage → Exit:** bumper plate hits the wall
+  - **Exit → Cup push → Line follow:** set distances by dead reckoning
+  - **Loop → Exit loop:** accumulated heading change shows one full lap
+  - **Line follow → Reverse:** CP#7 reached
+  - **Reverse → Stop:** finish line distance reached
+  - **Any state → Stop:** `ticks_ms()` timeout if an expected cue never comes
+
+  ### From Steering Decision to Wheel Speed
+  - **1. Sense:** the 13 sensors give a weighted centroid, which is where the line sits under Romi
+  - **2. Outer loop:** the line-position error times a gain becomes a yaw-rate request (IMU yaw rate is used instead during lane changes and turns)
+  - **3. Split:** the yaw-rate request speeds up one wheel and slows the other around a base speed
+
+  ```python
+  error = centroid - CENTER
+  yaw_rate = KP_LINE * error
+  v_left  = V_BASE - yaw_rate * TRACK / 2
+  v_right = V_BASE + yaw_rate * TRACK / 2
+  ```
+
+  - **4. Inner loop:** each wheel's P controller compares the requested and measured speed, limits the voltage, and converts it to a PWM duty cycle
+
+  ```python
+  volts = kp * (v_target - v_measured)
+  volts = max(-V_MAX, min(V_MAX, volts))
+  motor.set_duty(voltage_to_duty(volts))
+  ```
+
+  ### Algorithms That Mattered
+  - **Weighted centroid:** smooth line position from all 13 sensors; a low total reading means the line is lost
+  - **Encoder distance triggers:** the most repeatable way to know when to leave the line or stop pushing the cup
+  - **Lap counting:** add up the heading change and stop the loop at 360°
+  - **Timeouts:** a nonblocking time check keeps Romi from driving forever if a cue is missed
