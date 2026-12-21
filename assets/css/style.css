@@ -27,7 +27,7 @@ body {
   font-family: Verdana, Tahoma, "DejaVu Sans", Arial, sans-serif;
   font-size: 15px;
   color: var(--text);
-  background: var(--page-bg) url("../images/stars.svg") repeat;
+  background: var(--page-bg) url("../images/311h.gif") repeat;
   background-attachment: fixed;            /* stars stay put while you scroll, like the original */
 }
 /* The "live" sparkle layer: a see-through animated SVG laid over the star
