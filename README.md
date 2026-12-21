@@ -1,9 +1,9 @@
-## Mechatronics II Term Project Website by Mech 25 - Deja Jones, Karen Miranda, and Tiffany Mosqueda
+# Mechatronics II Term Project Website by Mech 25 - Deja Jones, Karen Miranda, and Tiffany Mosqueda
 
-#Code to Run Romi
+## Code to Run Romi
 https://github.com/DejaMJones/Romi-Term-Project-Code
 
-# Folder map
+## Folder map
 ```
 _config.yml          site title + baseurl (read the comment in it!)
 _data/               ALL your content (edit these, not the HTML)
@@ -20,4 +20,4 @@ assets/css/style.css    every color + the layout (colors at the top)
 assets/js/theme.js      "Pick a Color" switcher
 assets/images/          311h.gif (background), sparkles.svg (twinkle layer), diagram gallery, profile pictures, track/obstacle course image 
 ```
-# A 2009-MySpace-style Jekyll site with graphics from [Fillster](https://www.fillster.com/background-codes/311.html)
+## A 2009-MySpace-style Jekyll site with graphics from [Fillster](https://www.fillster.com/background-codes/311.html)
