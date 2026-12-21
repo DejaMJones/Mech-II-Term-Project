@@ -104,3 +104,17 @@ friends_links:
 
 # Where the "Add Comment" link goes (GitHub Pages is static, see README)
 add_comment_url: "mailto:djones74@calpoly.edu"
+
+# ---- Extra left-column boxes ----
+box1_title: "Box One Title"
+box1_body: |
+  ### Subheader
+  - First bullet
+  - **Bold label:** second bullet
+
+box2_title: "Box Two Title"
+box2_body: |
+  Regular paragraph text works too.
+
+  ### Another Subheader
+  - Bullet
