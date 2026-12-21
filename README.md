@@ -32,7 +32,7 @@ assets/images/          stars.svg (background), sparkles.svg (twinkle layer), pl
 
 ## Make it yours
 
-1. Open `_data/profile.yml` and change the text. Double-check your YouTube handle (`@TheJermz`).
+1. Open `_data/profile.yml` and change the text. Double-check your YouTube handle (`@DejaMJones`).
 2. Upload your photo as `assets/images/profile.jpg` and set `photo: "/assets/images/profile.jpg"`.
 3. Set `video.youtube_id` to one of your videos (the part after `watch?v=`).
 4. Swap the friends in `_data/friends.yml`.
