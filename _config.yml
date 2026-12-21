@@ -10,7 +10,7 @@ description: "Mechatronics II Term Project Website for Mech 25's Romi named Suki
 # ---- THE #1 GOTCHA ON GITHUB PAGES ----
 # Repo named  <your-username>.github.io  -> leave baseurl as ""
 # Any other repo name, e.g. "myspace-site" -> baseurl: "/myspace-site"
-baseurl: ""
+baseurl: "/Myspace_Jekyll_Template"
 url: ""                      # e.g. "https://your-username.github.io"
 
 markdown: kramdown
