@@ -1,0 +1,8 @@
+{%- comment -%}
+  Small helper. Usage (inside curly-percent tags):  include url.html u=some.url
+  - Links starting with "/" (pages/files in THIS site) get the baseurl added.
+  - Everything else (https://..., #anchors, mailto:) is printed as-is.
+{%- endcomment -%}
+{%- assign u = include.u | default: "#" -%}
+{%- assign first = u | slice: 0 -%}
+{%- if first == "/" -%}{{ u | relative_url }}{%- else -%}{{ u }}{%- endif -%}

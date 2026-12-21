@@ -1,0 +1,8 @@
+- label: "About"
+  url: "/"
+- label: "YouTube"
+  url: "https://www.youtube.com/@TheJermz"
+- label: "Contact"
+  url: "mailto:you@example.com"
+- label: "Back to Top"
+  url: "#"

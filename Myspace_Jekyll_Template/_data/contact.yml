@@ -1,0 +1,26 @@
+# The 8 buttons in the "Contacting ___" box (2 columns, left-to-right).
+# Point them anywhere you want - they're just links.
+- label: "Add to Friends"
+  icon: "➕"
+  url: "https://www.youtube.com/@TheJermz?sub_confirmation=1"   # opens the Subscribe popup
+- label: "Forward to Friend"
+  icon: "📨"
+  url: "mailto:?subject=Check%20out%20TheJermz&body=https://www.youtube.com/@TheJermz"
+- label: "Send Message"
+  icon: "✉️"
+  url: "mailto:you@example.com"
+- label: "Add to Favorites"
+  icon: "⭐"
+  url: "https://www.youtube.com/@TheJermz/playlists"
+- label: "IM / Call"
+  icon: "💬"
+  url: "#"                      # e.g. your Discord invite link
+- label: "Block User"
+  icon: "🚫"
+  url: "#"                      # it's a joke button. you can't block me.
+- label: "Add to Group"
+  icon: "👥"
+  url: "#"                      # e.g. your Discord server
+- label: "Rank User"
+  icon: "🏆"
+  url: "#comments"

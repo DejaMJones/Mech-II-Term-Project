@@ -1,0 +1,202 @@
+/* ==========================================================
+   style.css  -  the whole "2009 MySpace" look
+   ========================================================== */
+
+/* ---------- 1. THEME COLORS ----------
+   Every color on the page comes from these variables.
+   Change one here and it changes everywhere.
+   The "Pick a Color" radio buttons swap to the [data-theme] sets below. */
+:root {
+  --page-bg:      #FFA3F5;   /* pink behind the stars */
+  --topbar-bg:    #2A2A2A;
+  --nav-bg:       #CD00CD;
+  --nav-link:     #FFCCDD;
+  --box-bg:       #971855;
+  --box-border:   #CD00CD;
+  --text:         #FFFFFF;
+  --link:         #FF8AC6;   /* pink links */
+  --label:        #B2DFEE;   /* light-blue table labels */
+  --contact-bg:   #E0E1E2;
+  --contact-link: #1F4FD1;
+}
+
+/* ---------- 2. BASICS ---------- */
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  font-family: Verdana, Tahoma, "DejaVu Sans", Arial, sans-serif;
+  font-size: 15px;
+  color: var(--text);
+  background: var(--page-bg) url("../images/stars.svg") repeat;
+  background-attachment: fixed;            /* stars stay put while you scroll, like the original */
+}
+/* The "live" sparkle layer: a see-through animated SVG laid over the star
+   background. pointer-events:none means clicks pass straight through it. */
+body::before {
+  content: "";
+  position: fixed; inset: 0;
+  background: url("../images/sparkles.svg") repeat;
+  pointer-events: none;
+  z-index: 0;
+}
+/* Keep all real content ABOVE the sparkle layer */
+.topbar, .navbar, .page, .site-footer { position: relative; z-index: 1; }
+/* Visitors who turn off animations in their OS settings don't get flicker */
+@media (prefers-reduced-motion: reduce) { body::before { display: none; } }
+
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ---------- 3. TOP BAR + LOGO + SEARCH ---------- */
+.topbar { background: var(--topbar-bg); }
+.topbar-inner {
+  max-width: 1000px; margin: 0 auto; padding: 22px 20px;
+  display: flex; align-items: center; justify-content: space-between; gap: 20px;
+}
+.logo {
+  display: flex; align-items: center; gap: 8px;
+  color: #FFFFFF;
+  font-family: "Trebuchet MS", "Arial Rounded MT Bold", Arial, sans-serif;
+  font-size: 42px; font-weight: bold; letter-spacing: -1px;
+}
+.logo:hover { text-decoration: none; }
+.logo-icon { height: 44px; width: auto; }
+.logo .tm { font-size: 12px; align-self: flex-end; margin-bottom: 8px; }
+
+.search { display: flex; flex: 0 1 440px; }
+.search input {
+  flex: 1; min-width: 0; padding: 9px 12px; font-size: 14px;
+  border: 2px solid #A9C4E8; border-right: 0; border-radius: 6px 0 0 6px;
+}
+.search button {
+  padding: 0 14px; font-weight: bold; cursor: pointer;
+  border: 2px solid #A9C4E8; border-radius: 0 6px 6px 0;
+  background: linear-gradient(#FFFFFF, #D6E4F5);
+}
+
+/* ---------- 4. RED NAV BAR ---------- */
+.navbar { background: var(--nav-bg); }
+.navbar-inner {
+  max-width: 1000px; margin: 0 auto; padding: 0 20px;
+  display: flex; flex-wrap: wrap; gap: 0 38px;
+}
+.navbar a {
+  color: var(--nav-link); font-weight: bold; font-size: 18px;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  padding: 14px 0; display: inline-block;
+}
+
+/* ---------- 5. TWO-COLUMN LAYOUT ---------- */
+.page { max-width: 1000px; margin: 26px auto; padding: 0 20px; }
+.columns {
+  display: grid;
+  grid-template-columns: 400px 1fr;   /* left column fixed, right column takes the rest */
+  gap: 26px;
+  align-items: start;
+}
+
+/* ---------- 6. THE BOXES (dark background, red border) ---------- */
+.box {
+  background: var(--box-bg);
+  border: 3px solid var(--box-border);
+  padding: 12px 18px;
+  margin-bottom: 26px;
+}
+.box-header { font-size: 18px; margin: 0 0 12px; }
+.box-title { font-size: 28px; margin: 0 0 14px; }
+.box-title.big { font-size: 27px; margin: 0 0 6px; }
+.muted { color: #BBBBBB; font-size: 13px; margin: 6px 0 0; }
+
+/* Profile box */
+.profile-top { display: flex; gap: 22px; }
+.profile-photo { width: 170px; height: 220px; object-fit: cover; display: block; flex-shrink: 0; }
+.profile-info { display: flex; flex-direction: column; justify-content: center; font-size: 16px; line-height: 1.35; }
+.last-login { margin-top: 40px; }
+.mood { margin-top: 10px; font-size: 16px; }
+.mood-emoji { font-size: 20px; }
+.view-my { font-size: 16px; margin-top: 2px; }
+
+/* Contacting box: dark title strip + light gray button area */
+.contact-box { padding: 0; }
+.contact-box .box-header { margin: 0; padding: 12px 18px; }
+.contact-grid {
+  background: var(--contact-bg);
+  display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px;
+  padding: 12px 10px;
+}
+.contact-link {
+  display: flex; align-items: center; gap: 10px; padding: 6px;
+  color: var(--contact-link); font-weight: bold; font-size: 16px;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+.contact-icon { width: 28px; text-align: center; font-size: 20px; }
+
+/* Music player box */
+.music-box { padding: 0; background: linear-gradient(#F7F7F7, #CFCFCF); color: #333333; }
+.music-header { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; }
+.music-logo {
+  font-family: Impact, "Arial Black", sans-serif; font-size: 34px; color: #3A3A3A;
+  display: flex; flex-direction: column; line-height: .9;
+}
+.music-logo small { font-family: Verdana, sans-serif; font-size: 10px; font-weight: bold; }
+.popout { font-size: 13px; color: #555555; }
+.music-body { background: #1E1E1E; color: #FFFFFF; padding: 12px 14px; }
+.now-playing { font-size: 13px; margin-bottom: 8px; }
+.music-body audio { width: 100%; display: block; }
+
+/* Two-column label/value tables (Interests + Details) */
+.info-table { border-collapse: collapse; width: 100%; }
+.info-table th {
+  color: var(--label); text-align: left; vertical-align: top;
+  padding: 7px 16px 7px 0; white-space: nowrap; font-weight: bold;
+}
+.info-table td { padding: 7px 0; vertical-align: top; line-height: 1.3; }
+.url-row { margin-bottom: 8px; font-weight: bold; font-size: 16px; }
+.url-badge {
+  background: #F7931E; color: #FFFFFF; font-size: 10px;
+  padding: 1px 5px; border: 1px solid #C0601A; border-radius: 2px; margin-right: 4px;
+}
+
+/* Video box: 16:9 YouTube player */
+.video-box { padding: 0; background: #000000; }
+.video-wrap { position: relative; aspect-ratio: 16 / 9; }
+.video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* Blurbs */
+.blurbs-box h3 { font-size: 18px; margin: 18px 0 8px; }
+.blurbs-box p { line-height: 1.4; margin: 0 0 12px; }
+
+/* Friend Space */
+.friend-count { font-weight: bold; margin: 0 0 16px 22px; }
+.friend-count .count { font-size: 21px; font-weight: normal; }
+.friend-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px 12px; justify-items: center; }
+.friend { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
+.friend img { width: 92px; height: 100px; object-fit: cover; display: block; }
+.friend-links { text-align: right; margin-top: 20px; }
+
+/* Comments */
+.comment { display: grid; grid-template-columns: 120px 1fr; gap: 18px; margin-bottom: 20px; }
+.comment-author { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.comment-author img { width: 84px; height: 110px; object-fit: cover; display: block; }
+.comment-date { font-weight: bold; font-size: 19px; margin-bottom: 10px; }
+.comment-body p { margin: 0 0 10px; line-height: 1.35; }
+.add-comment { text-align: right; }
+
+/* ---------- 7. FOOTER ---------- */
+.site-footer { text-align: center; font-size: 12px; color: #CC0000; padding: 6px 20px 34px; }
+.site-footer a { color: #CC0000; }
+.copyright { margin-top: 6px; }
+
+/* ---------- 8. PHONES / SMALL SCREENS ---------- */
+@media (max-width: 860px) {
+  .columns { grid-template-columns: 1fr; }             /* stack the columns */
+  .topbar-inner { flex-direction: column; align-items: stretch; }
+  .search { flex-basis: auto; }
+  .navbar-inner { gap: 0 20px; }
+}
+@media (max-width: 480px) {
+  .profile-top { flex-direction: column; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .friend-grid { grid-template-columns: repeat(2, 1fr); }
+  .comment { grid-template-columns: 1fr; }
+}

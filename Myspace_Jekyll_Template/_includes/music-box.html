@@ -1,0 +1,16 @@
+{% assign s = site.data.profile.song %}
+<section class="box music-box">
+  <div class="music-header">
+    <span class="music-logo"><small>{{ site.title }}</small>music</span>
+    <span class="popout">Now Playing &#9835;</span>
+  </div>
+  <div class="music-body">
+    <div class="now-playing"><b>{{ s.title }}</b> &mdash; {{ s.artist }}</div>
+    {% if s.file and s.file != "" %}
+      <!-- Browsers block autoplay with sound, so the visitor has to press play -->
+      <audio controls preload="none" src="{% include url.html u=s.file %}"></audio>
+    {% else %}
+      <p class="muted">No song yet &mdash; drop an .mp3 in assets/audio/ and set song.file in _data/profile.yml</p>
+    {% endif %}
+  </div>
+</section>
