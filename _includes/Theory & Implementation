@@ -1,0 +1,5 @@
+{% assign p = site.data.profile %}
+<section class="box blurbs-box">
+  <h2 class="box-header">{{ p.box1_title }}</h2>
+  {{ p.box1_body | markdownify }}
+</section>
