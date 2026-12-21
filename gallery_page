@@ -1,0 +1,20 @@
+---
+layout: default
+title: "Pics"
+permalink: /pics/
+---
+{% assign exts = ".jpg,.jpeg,.png,.gif,.webp" | split: "," %}
+<section class="box">
+  <h2 class="box-header">Pics</h2>
+  <div class="gallery">
+    {% for f in site.static_files %}
+      {% assign ext = f.extname | downcase %}
+      {% if f.path contains '/assets/images/gallery/' and exts contains ext %}
+        <a href="{{ f.path | relative_url }}" target="_blank">
+          <img src="{{ f.path | relative_url }}" alt="{{ f.basename }}" loading="lazy">
+        </a>
+      {% endif %}
+    {% endfor %}
+  </div>
+  <p><a href="{{ '/' | relative_url }}">&larr; Back to profile</a></p>
+</section>
