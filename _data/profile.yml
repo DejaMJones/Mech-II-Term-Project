@@ -63,8 +63,8 @@ details:
   
 # ---- Image at the top of the right column ----
 top_image:
-  file: "/assets/images/track_image.png.jpg"
-  alt: "Term PRohect Game Board"   # describes the image for screen readers
+  file: "/assets/images/track_image.png"
+  alt: "Term Project Game Board"   # describes the image for screen readers
   caption: ""                      # optional text under the image; leave "" for none
 
 # ---- Video box ----
