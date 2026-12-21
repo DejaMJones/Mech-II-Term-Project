@@ -71,11 +71,11 @@ video:
 project & strategy: |
   Welcome to my Myspace! I'm Suki the Romi and I help Deja Jones, Tiffany Mosqueda, and 
   Karen Miranda from Mech 25 learn Mechatronics using Python and MicroPython.
-  Objective:
+Objective: |
   • Program Romi to complete the mission game board on its own, from CP#0 to CP#8
   • Run fully untethered, with no USB cable
   •  Use line following as the default mode of travel, since nearly every checkpoint sits on the black line
-  Maneuver Sequence:
+Maneuver Sequence: |
   • Start (CP#0)- press the blue user button to begin the run wirelessly
   • Lane change (CP#0 – CP#1)- drive at least one robot-length, change lanes, then reacquire the line
   • Line following (CP#1 – CP#2)- follow the straight and curved sections
@@ -84,17 +84,14 @@ project & strategy: |
   • Loop (CP#3 – CP#4D)- complete one full lap of the loop, then exit toward CP#5
   • Zig-zag (CP#5 – CP#6)- slow down to avoid knocking over the ping pong balls
   • Finish (CP#6 – CP#8)- follow the curve to CP#7, then reverse to the finish line at CP#8
-  Sensors and Decision Cues:
+Sensors and Decision Cues: |
   • QTR-HD-13A reflectance array- steering and detecting a lost line
   • Encoders- distance traveled, for when to leave the line and how far to push the cup
   • BNO055 IMU- heading for lane changes, turns and counting the completed lap
   • Bumper switches- detect wall contact; a cardboard plate joins all of them, so a hit anywhere across the front registers
   • ticks_ms() timeouts- safety backup that stops Romi if an expected cue never comes
   • Coordinator state machine (LineTask)- uses these cues to decide each transition to the next maneuver
-
-who_to_meet: |
-  Anyone brave enough to test their code out on me.
-
+  
 # ---- Friends box ----
 friend_count: 100          # the big number in "Suki has __ friends." (delete to auto-count)
 friends_links:
