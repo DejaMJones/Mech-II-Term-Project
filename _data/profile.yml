@@ -21,7 +21,7 @@ mood_emoji: "🚀"
 
 view_my:
   - label: "Diagrams"
-    url: "#"
+    url: "/gallery/"
   - label: "Videos"
     url: "https://www.youtube.com/@dejajones4468/videos"      # CHECK: is @TheJermz your real handle?
   - label: "Code"
