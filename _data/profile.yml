@@ -16,8 +16,8 @@ about_lines:
   - "San Luis Obispo, CA"
   - "United States"
 
-mood: "spooked"
-mood_emoji: "👻"
+mood: "rushed"
+mood_emoji: "🚀"
 
 view_my:
   - label: "Pics"
@@ -49,13 +49,13 @@ interests:
     value: "2000 Honda S2000"
 
 # ---- Details box ----
-url: "https://www.youtube.com/@TheJermz"
-url_label: "youtube.com/@TheJermz"
+url: "https://www.youtube.com/@dejajones4468"
+url_label: "youtube.com/@dejajones4468"
 details:
   - label: "Status"
     value: "Cruisin'"
   - label: "Here for"
-    value: "Mechatronics II Grade, Friends"
+    value: "A Mechatronics II Grade"
   - label: "Zodiac Sign"
     value: "???"
   - label: "Education"
