@@ -156,3 +156,9 @@ box1_body: |
   - **Encoder distance triggers:** the most repeatable way to know when to leave the line or stop pushing the cup
   - **Lap counting:** add up the heading change and stop the loop at 360°
   - **Timeouts:** a nonblocking time check keeps Romi from driving forever if a cue is missed
+  
+# ---- Image at the top of the right column ----
+top_image:
+  file: "/assets/images/banner.jpg"
+  alt: "Suki on the game board"   # describes the image for screen readers
+  caption: ""                      # optional text under the image; leave "" for none
