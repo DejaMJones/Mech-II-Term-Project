@@ -1,0 +1,6 @@
+<footer class="site-footer">
+  {% for item in site.data.footer %}
+    <a href="{% include url.html u=item.url %}">{{ item.label }}</a>{% unless forloop.last %} | {% endunless %}
+  {% endfor %}
+  <div class="copyright">&copy; {{ site.time | date: "%Y" }} {{ site.data.profile.name }}</div>
+</footer>

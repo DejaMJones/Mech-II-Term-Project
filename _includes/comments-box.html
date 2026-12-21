@@ -1,0 +1,19 @@
+{% assign p = site.data.profile %}
+<section class="box comments-box" id="comments">
+  <h2 class="box-header">{{ p.name }}'s Friends Comments</h2>
+
+  {% for c in site.data.comments %}
+    <div class="comment">
+      <a class="comment-author" href="{% include url.html u=c.url %}">
+        <span>{{ c.name }}</span>
+        <img src="{% include url.html u=c.photo %}" alt="{{ c.name }}">
+      </a>
+      <div class="comment-body">
+        <div class="comment-date">{{ c.date | date: "%b %-d %Y %-I:%M %p" }}</div>
+        {{ c.text | markdownify }}
+      </div>
+    </div>
+  {% endfor %}
+
+  <div class="add-comment"><a href="{% include url.html u=p.add_comment_url %}">Add Comment</a></div>
+</section>

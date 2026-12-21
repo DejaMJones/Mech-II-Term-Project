@@ -1,0 +1,11 @@
+{% assign v = site.data.profile.video %}
+<section class="box video-box">
+  <div class="video-wrap">
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/{{ v.youtube_id }}"
+      title="{{ v.title }}"
+      allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen
+      loading="lazy"></iframe>
+  </div>
+</section>

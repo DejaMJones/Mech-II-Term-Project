@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="440" viewBox="0 0 340 440">
+  <!-- Placeholder profile photo. Upload your own as assets/images/profile.jpg
+       and change "photo:" in _data/profile.yml -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3B0A45"/>
+      <stop offset="1" stop-color="#0D0D0D"/>
+    </linearGradient>
+  </defs>
+  <rect width="340" height="440" fill="url(#g)"/>
+  <circle cx="170" cy="165" r="70" fill="#9A9A9A"/>
+  <path d="M50,440 C50,330 105,290 170,290 C235,290 290,330 290,440 Z" fill="#9A9A9A"/>
+  <text x="170" y="415" text-anchor="middle" font-family="Verdana, sans-serif" font-size="22" font-weight="bold" fill="#99FF00">YOUR PIC HERE</text>
+</svg>

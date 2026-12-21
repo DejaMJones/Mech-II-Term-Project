@@ -4,8 +4,8 @@
 #  If you change it while running "jekyll serve", restart it.
 # ==========================================================
 
-title: "jermzspace"          # shows in the browser tab AND as the logo text
-description: "TheJermz - horror & competitive gaming on PS5 and PC"
+title: "MechIIspace"          # shows in the browser tab AND as the logo text
+description: "Mechatronics II Term Project Website for Mech 25's Romi named Suki"
 
 # ---- THE #1 GOTCHA ON GITHUB PAGES ----
 # Repo named  <your-username>.github.io  -> leave baseurl as ""

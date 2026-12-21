@@ -1,0 +1,8 @@
+- label: "About"
+  url: "/"
+- label: "YouTube"
+  url: "https://www.youtube.com/@TheJermz"
+- label: "Contact"
+  url: "mailto:djones74@calpoly.edu"
+- label: "Back to Top"
+  url: "#"

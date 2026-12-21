@@ -1,0 +1,90 @@
+# ==========================================================
+#  _data/profile.yml  -  ALL of your profile text lives here.
+#  Templates read it as  site.data.profile.<field>
+#  YAML rules:  indent with SPACES (never tabs), and wrap text
+#  in "quotes" if it contains a colon  :  or starts with  @  or #
+# ==========================================================
+
+name: "Suki the Romi"                         # used in "Contacting Suki", "Suki's Interests"...
+headline: "Suki, Mech 25"                  # big title at the top of the profile box
+photo: "/assets/images/profile.svg"   # swap for /assets/images/profile.jpg once you upload one
+
+# Lines next to the profile photo (add or remove as many as you want)
+about_lines:
+  - "Pink Romi Bot"
+  - "23 years old"
+  - "Can Luis Obispo, CA"
+  - "United States"
+
+mood: "spooked"
+mood_emoji: "👻"
+
+view_my:
+  - label: "Pics"
+    url: "#"
+  - label: "Videos"
+    url: "https://www.youtube.com/@TheJermz/videos"      # CHECK: is @TheJermz your real handle?
+  - label: "Playlists"
+    url: "https://www.youtube.com/@TheJermz/playlists"
+
+# ---- Music player box ----
+song:
+  title: "Track Name"
+  artist: "Artist Name"
+  file: ""            # e.g. "/assets/audio/song.mp3"  (only use music you have the rights to!)
+
+# ---- Interests box (label column / value column) ----
+interests:
+  - label: "General"
+    value: "Obstacle courses, everything pink"
+    url: ""
+  - label: "Music"
+    value: "Whatever's on the stream playlist"
+  - label: "Movies"
+    value: "Anything that makes me jump"
+  - label: "Television"
+    value: "Fast and Furious Tokyo Drift"
+  - label: "Books"
+    value: "Linux for Dummies"
+  - label: "Heroes"
+    value: "2000 Honda S2000"
+
+# ---- Details box ----
+url: "https://www.youtube.com/@TheJermz"
+url_label: "youtube.com/@TheJermz"
+details:
+  - label: "Status"
+    value: "Cruisin'"
+  - label: "Here for"
+    value: "Mechatronics II Grade, Friends"
+  - label: "Zodiac Sign"
+    value: "???"
+  - label: "Education"
+    value: "Soon-to-be Mechanical Engineering Grad"
+
+# ---- Video box ----
+video:
+  title: "Latest video"
+  # The ID is the part after  watch?v=  in a YouTube link.
+  # This placeholder is... a classic. Replace it with one of YOUR videos.
+  youtube_id: "dQw4w9WgXcQ"
+
+# ---- Blurbs box  ( the  |  lets you write multiple lines / paragraphs ) ----
+about_me: |
+  Welcome to my Myspace! I'm Suki, and I help Deja Jones, Tiffany Mosqueda, and 
+  Karen Miranda from Mech 25 learn Mechatronics using Python and MicroPython.
+
+  When I'm not running around the track I like chillin' in my box with the spare parts.
+
+who_to_meet: |
+  Anyone brave enough to test their code out on me.
+
+# ---- Friends box ----
+friend_count: 100          # the big number in "Suki has __ friends." (delete to auto-count)
+friends_links:
+  all: "#friends"
+  online: "#friends"
+  new: "#friends"
+
+# Where the "Add Comment" link goes (GitHub Pages is static, see README)
+add_comment_url: "mailto:djones74@calpoly.edu"
