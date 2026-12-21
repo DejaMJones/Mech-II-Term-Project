@@ -1,7 +1,9 @@
 # Fillster Myspace Template: a 2009-MySpace-style Jekyll site
 
-## Folder map
+## Code to Run Romi
+https://github.com/DejaMJones/Romi-Term-Project-Code
 
+## Folder map
 ```
 _config.yml          site title + baseurl (read the comment in it!)
 _data/               ALL your content (edit these, not the HTML)
