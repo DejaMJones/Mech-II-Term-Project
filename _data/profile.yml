@@ -20,11 +20,11 @@ mood: "rushed"
 mood_emoji: "🚀"
 
 view_my:
-  - label: "Pics"
+  - label: "Diagrmas"
     url: "#"
   - label: "Videos"
     url: "https://www.youtube.com/@dejajones4468/videos"      # CHECK: is @TheJermz your real handle?
-  - label: "Playlists"
+  - label: "Code"
     url: "https://www.youtube.com/@dejajones4468.playlists"
 
 # ---- Music player box ----
@@ -36,15 +36,15 @@ song:
 # ---- Interests box (label column / value column) ----
 interests:
   - label: "General"
-    value: "Obstacle courses, everything pink"
+    value: "Obstacle courses, trying new things"
   - label: "Music"
-    value: "Whatever's on the stream playlist"
+    value: "Anything with the word Pink in it!"
   - label: "Movies"
-    value: "Anything that makes me jump"
+    value: "2 Fast 2 Furious"
   - label: "Television"
-    value: "Fast and Furious Tokyo Drift"
+    value: "Abbott Elementary"
   - label: "Books"
-    value: "Linux for Dummies"
+    value: "Python for Dummies"
   - label: "Heroes"
     value: "2000 Honda S2000"
 
