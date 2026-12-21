@@ -4,7 +4,7 @@
 #  If you change it while running "jekyll serve", restart it.
 # ==========================================================
 
-title: "MechIIspace"          # shows in the browser tab AND as the logo text
+title: "MechSpace"          # shows in the browser tab AND as the logo text
 description: "Mechatronics II Term Project Website for Mech 25's Romi named Suki"
 
 # ---- THE #1 GOTCHA ON GITHUB PAGES ----
