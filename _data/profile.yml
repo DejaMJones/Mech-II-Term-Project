@@ -25,7 +25,7 @@ view_my:
   - label: "Videos"
     url: "https://www.youtube.com/@dejajones4468/videos"      # CHECK: is @TheJermz your real handle?
   - label: "Code"
-    url: "https://www.youtube.com/@dejajones4468.playlists"
+    url: "https://github.com/DejaMJones/Romi-Term-Project-Code"
 
 # ---- Music player box ----
 song:
